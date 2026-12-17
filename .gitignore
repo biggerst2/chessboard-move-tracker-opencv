@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+engine/
+engine.json
+partier/
+pjasstilar/
+calibration*.json
+samples/*.png
+*.npz
+.env*
